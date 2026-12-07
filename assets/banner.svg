@@ -1,0 +1,244 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280">
+  <defs>
+    <!-- Gradient backgrounds -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d1117"/>
+      <stop offset="50%" style="stop-color:#161b22"/>
+      <stop offset="100%" style="stop-color:#0d1117"/>
+    </linearGradient>
+    
+    <linearGradient id="titleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#58a6ff"/>
+      <stop offset="50%" style="stop-color:#a371f7"/>
+      <stop offset="100%" style="stop-color:#f78166"/>
+    </linearGradient>
+    
+    <linearGradient id="subtitleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#8b949e"/>
+      <stop offset="100%" style="stop-color:#58a6ff"/>
+    </linearGradient>
+    
+    <!-- Animated flow lines for supply chain -->
+    <linearGradient id="flowGradient1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:0"/>
+      <stop offset="50%" style="stop-color:#58a6ff;stop-opacity:0.8"/>
+      <stop offset="100%" style="stop-color:#58a6ff;stop-opacity:0"/>
+      <animate attributeName="x1" values="0%;100%;0%" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="100%;0%;100%" dur="4s" repeatCount="indefinite"/>
+    </linearGradient>
+    
+    <linearGradient id="flowGradient2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#a371f7;stop-opacity:0"/>
+      <stop offset="50%" style="stop-color:#a371f7;stop-opacity:0.6"/>
+      <stop offset="100%" style="stop-color:#a371f7;stop-opacity:0"/>
+      <animate attributeName="x1" values="100%;0%;100%" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0%;100%;0%" dur="5s" repeatCount="indefinite"/>
+    </linearGradient>
+    
+    <linearGradient id="flowGradient3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#f78166;stop-opacity:0"/>
+      <stop offset="50%" style="stop-color:#f78166;stop-opacity:0.5"/>
+      <stop offset="100%" style="stop-color:#f78166;stop-opacity:0"/>
+      <animate attributeName="x1" values="0%;100%;0%" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="100%;0%;100%" dur="6s" repeatCount="indefinite"/>
+    </linearGradient>
+    
+    <!-- Pulsing nodes -->
+    <radialGradient id="nodeGradient1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:1"/>
+      <stop offset="70%" style="stop-color:#58a6ff;stop-opacity:0.3"/>
+      <stop offset="100%" style="stop-color:#58a6ff;stop-opacity:0"/>
+      <animate attributeName="r" values="50%;80%;50%" dur="3s" repeatCount="indefinite"/>
+    </radialGradient>
+    
+    <radialGradient id="nodeGradient2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#a371f7;stop-opacity:1"/>
+      <stop offset="70%" style="stop-color:#a371f7;stop-opacity:0.3"/>
+      <stop offset="100%" style="stop-color:#a371f7;stop-opacity:0"/>
+      <animate attributeName="r" values="50%;80%;50%" dur="3.5s" repeatCount="indefinite"/>
+    </radialGradient>
+    
+    <radialGradient id="nodeGradient3" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#f78166;stop-opacity:1"/>
+      <stop offset="70%" style="stop-color:#f78166;stop-opacity:0.3"/>
+      <stop offset="100%" style="stop-color:#f78166;stop-opacity:0"/>
+      <animate attributeName="r" values="50%;80%;50%" dur="4s" repeatCount="indefinite"/>
+    </radialGradient>
+    
+    <radialGradient id="nodeGradient4" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#3fb950;stop-opacity:1"/>
+      <stop offset="70%" style="stop-color:#3fb950;stop-opacity:0.3"/>
+      <stop offset="100%" style="stop-color:#3fb950;stop-opacity:0"/>
+      <animate attributeName="r" values="50%;80%;50%" dur="2.8s" repeatCount="indefinite"/>
+    </radialGradient>
+    
+    <radialGradient id="nodeGradient5" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#d29922;stop-opacity:1"/>
+      <stop offset="70%" style="stop-color:#d29922;stop-opacity:0.3"/>
+      <stop offset="100%" style="stop-color:#d29922;stop-opacity:0"/>
+      <animate attributeName="r" values="50%;80%;50%" dur="3.2s" repeatCount="indefinite"/>
+    </radialGradient>
+    
+    <!-- Animated chart bars -->
+    <linearGradient id="barGradient1" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" style="stop-color:#58a6ff"/>
+      <stop offset="100%" style="stop-color:#58a6ff;stop-opacity:0.4"/>
+      <animate attributeName="y1" values="100%;30%;100%" dur="2.5s" repeatCount="indefinite"/>
+      <animate attributeName="y2" values="0%;70%;0%" dur="2.5s" repeatCount="indefinite"/>
+    </linearGradient>
+    
+    <linearGradient id="barGradient2" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" style="stop-color:#a371f7"/>
+      <stop offset="100%" style="stop-color:#a371f7;stop-opacity:0.4"/>
+      <animate attributeName="y1" values="100%;40%;100%" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="y2" values="0%;60%;0%" dur="3s" repeatCount="indefinite"/>
+    </linearGradient>
+    
+    <linearGradient id="barGradient3" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" style="stop-color:#f78166"/>
+      <stop offset="100%" style="stop-color:#f78166;stop-opacity:0.4"/>
+      <animate attributeName="y1" values="100%;35%;100%" dur="2.8s" repeatCount="indefinite"/>
+      <animate attributeName="y2" values="0%;65%;0%" dur="2.8s" repeatCount="indefinite"/>
+    </linearGradient>
+    
+    <linearGradient id="barGradient4" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" style="stop-color:#3fb950"/>
+      <stop offset="100%" style="stop-color:#3fb950;stop-opacity:0.4"/>
+      <animate attributeName="y1" values="100%;45%;100%" dur="3.2s" repeatCount="indefinite"/>
+      <animate attributeName="y2" values="0%;55%;0%" dur="3.2s" repeatCount="indefinite"/>
+    </linearGradient>
+    
+    <!-- Connection lines animation -->
+    <style>
+      @keyframes dash {
+        to { stroke-dashoffset: -20; }
+      }
+      .animated-dash {
+        stroke-dasharray: 10 10;
+        animation: dash 2s linear infinite;
+      }
+    </style>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="280" fill="url(#bgGradient)"/>
+  
+  <!-- Subtle grid pattern -->
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#21262d" stroke-width="0.5"/>
+  </pattern>
+  <rect width="1200" height="280" fill="url(#grid)" opacity="0.3"/>
+  
+  <!-- Animated supply chain flow lines (background) -->
+  <g opacity="0.15">
+    <!-- Horizontal flow lines -->
+    <path d="M 50,60 Q 300,60 400,80 Q 500,100 600,70 Q 700,40 850,60 Q 1000,80 1150,60" 
+          fill="none" stroke="url(#flowGradient1)" stroke-width="3" stroke-linecap="round"/>
+    <path d="M 50,140 Q 250,130 400,150 Q 550,170 700,140 Q 850,110 1000,130 Q 1150,150 1150,140" 
+          fill="none" stroke="url(#flowGradient2)" stroke-width="2" stroke-linecap="round"/>
+    <path d="M 50,220 Q 350,210 500,230 Q 650,250 800,220 Q 950,190 1100,210 Q 1150,220 1150,220" 
+          fill="none" stroke="url(#flowGradient3)" stroke-width="2.5" stroke-linecap="round"/>
+    
+    <!-- Vertical connectors -->
+    <line x1="400" y1="60" x2="400" y2="140" stroke="#58a6ff" stroke-width="1" stroke-dasharray="5,5" opacity="0.4">
+      <animate attributeName="opacity" values="0.1;0.5;0.1" dur="3s" repeatCount="indefinite"/>
+    </line>
+    <line x1="700" y1="70" x2="700" y2="140" stroke="#a371f7" stroke-width="1" stroke-dasharray="5,5" opacity="0.4">
+      <animate attributeName="opacity" values="0.1;0.5;0.1" dur="3.5s" repeatCount="indefinite"/>
+    </line>
+    <line x1="850" y1="60" x2="850" y2="140" stroke="#f78166" stroke-width="1" stroke-dasharray="5,5" opacity="0.4">
+      <animate attributeName="opacity" values="0.1;0.5;0.1" dur="2.8s" repeatCount="indefinite"/>
+    </line>
+  </g>
+  
+  <!-- Animated nodes representing supply chain nodes (background) -->
+  <g opacity="0.25">
+    <circle cx="200" cy="80" r="25" fill="url(#nodeGradient1)"/>
+    <circle cx="400" cy="100" r="30" fill="url(#nodeGradient2)"/>
+    <circle cx="700" cy="80" r="28" fill="url(#nodeGradient3)"/>
+    <circle cx="900" cy="120" r="22" fill="url(#nodeGradient4)"/>
+    <circle cx="1050" cy="80" r="20" fill="url(#nodeGradient5)"/>
+    <circle cx="300" cy="180" r="20" fill="url(#nodeGradient1)"/>
+    <circle cx="600" cy="180" r="24" fill="url(#nodeGradient2)"/>
+    <circle cx="850" cy="190" r="18" fill="url(#nodeGradient3)"/>
+    <circle cx="1100" cy="170" r="16" fill="url(#nodeGradient4)"/>
+    <circle cx="150" cy="230" r="15" fill="url(#nodeGradient5)"/>
+    <circle cx="500" cy="240" r="18" fill="url(#nodeGradient1)"/>
+    <circle cx="750" cy="240" r="16" fill="url(#nodeGradient2)"/>
+    <circle cx="1000" cy="230" r="14" fill="url(#nodeGradient3)"/>
+  </g>
+  
+  <!-- Animated chart bars (right side, background) -->
+  <g transform="translate(900, 180)" opacity="0.2">
+    <rect x="0" y="40" width="25" height="60" fill="url(#barGradient1)" rx="3">
+      <animate attributeName="y" values="40;10;40" dur="2.5s" repeatCount="indefinite"/>
+      <animate attributeName="height" values="60;90;60" dur="2.5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="35" y="40" width="25" height="60" fill="url(#barGradient2)" rx="3">
+      <animate attributeName="y" values="40;5;40" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="height" values="60;95;60" dur="3s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="70" y="40" width="25" height="60" fill="url(#barGradient3)" rx="3">
+      <animate attributeName="y" values="40;15;40" dur="2.8s" repeatCount="indefinite"/>
+      <animate attributeName="height" values="60;85;60" dur="2.8s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="105" y="40" width="25" height="60" fill="url(#barGradient4)" rx="3">
+      <animate attributeName="y" values="40;0;40" dur="3.2s" repeatCount="indefinite"/>
+      <animate attributeName="height" values="60;100;60" dur="3.2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  
+  <!-- Foreground content container - ensures text stays on top -->
+  <g class="foreground">
+    <!-- Title -->
+    <text x="600" y="105" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" 
+          font-size="42" font-weight="800" fill="url(#titleGradient)" letter-spacing="-0.5px">
+      Awesome Supply Chain Demand Planning
+    </text>
+    
+    <!-- Subtitle -->
+    <text x="600" y="150" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" 
+          font-size="18" font-weight="400" fill="url(#subtitleGradient)" letter-spacing="0.3px">
+      Curated SaaS Platforms &amp; Open-Source Tools for Forecasting, S&amp;OP, Inventory Optimization &amp; Replenishment
+    </text>
+    
+    <!-- Decorative separator line -->
+    <g transform="translate(600, 170)">
+      <line x1="-120" y1="0" x2="120" y2="0" stroke="#58a6ff" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+      <circle cx="-120" cy="0" r="4" fill="#58a6ff" opacity="0.6"/>
+      <circle cx="120" cy="0" r="4" fill="#a371f7" opacity="0.6"/>
+      <circle cx="0" cy="0" r="5" fill="#f78166" opacity="0.8">
+        <animate attributeName="r" values="5;7;5" dur="2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.8;1;0.8" dur="2s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+    
+    <!-- Tech tags/pills at bottom -->
+    <g transform="translate(600, 210)" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="600">
+      <g transform="translate(-280, 0)">
+        <rect x="0" y="0" width="90" height="24" rx="12" fill="#1f6feb" opacity="0.2" stroke="#1f6feb" stroke-width="1"/>
+        <text x="45" y="16" text-anchor="middle" fill="#58a6ff">Demand Forecasting</text>
+      </g>
+      <g transform="translate(-170, 0)">
+        <rect x="0" y="0" width="60" height="24" rx="12" fill="#a371f7" opacity="0.2" stroke="#a371f7" stroke-width="1"/>
+        <text x="30" y="16" text-anchor="middle" fill="#a371f7">S&amp;OP</text>
+      </g>
+      <g transform="translate(-80, 0)">
+        <rect x="0" y="0" width="80" height="24" rx="12" fill="#f78166" opacity="0.2" stroke="#f78166" stroke-width="1"/>
+        <text x="40" y="16" text-anchor="middle" fill="#f78166">Inventory Opt</text>
+      </g>
+      <g transform="translate(30, 0)">
+        <rect x="0" y="0" width="75" height="24" rx="12" fill="#3fb950" opacity="0.2" stroke="#3fb950" stroke-width="1"/>
+        <text x="37.5" y="16" text-anchor="middle" fill="#3fb950">Replenishment</text>
+      </g>
+      <g transform="translate(130, 0)">
+        <rect x="0" y="0" width="65" height="24" rx="12" fill="#d29922" opacity="0.2" stroke="#d29922" stroke-width="1"/>
+        <text x="32.5" y="16" text-anchor="middle" fill="#d29922">MRP</text>
+      </g>
+      <g transform="translate(220, 0)">
+        <rect x="0" y="0" width="80" height="24" rx="12" fill="#f78166" opacity="0.2" stroke="#f78166" stroke-width="1"/>
+        <text x="40" y="16" text-anchor="middle" fill="#f78166">Open Source</text>
+      </g>
+    </g>
+  </g>
+</svg>

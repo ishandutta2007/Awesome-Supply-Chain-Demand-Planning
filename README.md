@@ -1,6 +1,16 @@
-# Awesome-Supply-Chain-Demand-Planning
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Supply Chain Demand Planning Banner" width="100%">
+</p>
 
-## Top Supply Chain & Demand Planning Tools Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# 🎯 Awesome-Supply-Chain-Demand-Planning
+
+## 📦 Top Supply Chain & Demand Planning Tools Ecosystem
 
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
@@ -22,21 +32,23 @@ This repository tracks notable **SaaS platforms** and **open-source projects** f
 Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
 
 
-## Table of Contents
+## 📑 Table of Contents
 
-- [Sector Overview & Market Dynamics](#sector-overview--market-dynamics)
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-- [Open-Source GitHub Projects](#open-source-github-projects)
-- [How to Contribute](#how-to-contribute)
-- [Disclaimer](#disclaimer)
+- [📊 Sector Overview & Market Dynamics](#sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#saashosted-platforms)
+- [💻 Open-Source GitHub Projects](#open-source-github-projects)
+- [🤝 How to Contribute](#how-to-contribute)
+- [⚖️ Disclaimer](#disclaimer)
+- [⭐ Star History](#star-history)
+- [💖 Support](#support)
 
 
-## Sector Overview & Market Dynamics
+## 📊 Sector Overview & Market Dynamics
 
 The **Supply Chain Planning (SCP) software market** is estimated at **$8–10 billion ARR** (2024) and projected to reach **$15–18 billion by 2030** (CAGR ~10–12%). The sector is **moderately concentrated**: the top 5 vendors (Oracle, SAP, Kinaxis, Blue Yonder, Anaplan) capture ~55–60% of enterprise spend, but a long tail of specialized best-of-breed players (ToolsGroup, Coupa, o9, Logility, E2open) and emerging AI-native platforms keeps the market from being a pure "winner-take-all." Buyers typically adopt a **hub-and-spoke** architecture—core S&OP/IBP from a Tier-1 vendor complemented by niche forecasting, inventory optimization, or network-design modules.
 
 
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Product | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
 |---------|-------------|------------------------|-------------------------|-----------------------------------|
@@ -54,7 +66,7 @@ The **Supply Chain Planning (SCP) software market** is estimated at **$8–10 
 > **Sorting**: By company size (revenue/valuation, descending). Pricing reflects typical **starting enterprise tier** (minimum viable deployment) sourced from vendor disclosures, analyst reports (Gartner, IDC), and public procurement data. Free-tier/trial columns reflect **actual limits** (days, users, data volume) — not marketing language.
 
 
-## Open-Source GitHub Projects
+## 💻 Open-Source GitHub Projects
 
 | Project | Stars | Description |
 |---------|-------|-------------|
@@ -88,7 +100,7 @@ The **Supply Chain Planning (SCP) software market** is estimated at **$8–10 
 > **Sorting**: By GitHub stars (descending). Star badges link directly to each repo's stargazers page. Counts are approximate as of December 2026.
 
 
-### Additional Strong Open-Source Options
+### 🔧 Additional Strong Open-Source Options
 
 - **[DeepAR (AWS)](https://github.com/awslabs/autogluon-ts)** — AutoGluon-TS provides DeepAR, Temporal Fusion Transformers, and other deep learning models for probabilistic forecasting.
 - **[GluonTS](https://github.com/awslabs/gluonts)** — AWS's probabilistic time-series modeling library with deep learning models (DeepAR, MQ-RNN, GPForecaster) and evaluation tools.
@@ -100,7 +112,7 @@ The **Supply Chain Planning (SCP) software market** is estimated at **$8–10 
 - **[SupplyChainGym](https://github.com/supplychaingym/supplychaingym)** — OpenAI Gym environments for supply chain RL: inventory control, vehicle routing, production scheduling.
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 1. Fork the repo
 2. Add your entry in the appropriate section (SaaS or Open-Source)
@@ -111,6 +123,25 @@ The **Supply Chain Planning (SCP) software market** is estimated at **$8–10 
 7. Open a Pull Request
 
 
-## Disclaimer
+## ⚖️ Disclaimer
 
 This list is curated for informational purposes only. Pricing, trial terms, and company figures are **estimates based on public sources** (vendor websites, analyst reports, SEC filings, procurement disclosures) as of **December 2026** and may have changed. Always verify with the vendor before making purchasing decisions. Inclusion does not imply endorsement. Star counts are snapshots and fluctuate daily.
+
+
+## ⭐ Star History
+
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Supply-Chain-Demand-Planning&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Supply-Chain-Demand-Planning&type=date&legend=top-left)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Supply-Chain-Demand-Planning&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Supply-Chain-Demand-Planning&type=date&legend=top-left)
+
+
+## 💖 Support
+
+If you find this curated list helpful, please consider:
+
+- ⭐ **Starring** this repository
+- 🍴 **Forking** it for your own use
+- 📢 **Sharing** it with your network
+- 💡 **Contributing** new tools or corrections via PR
+- ☕ **Buying me a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
+
+Your support keeps this list updated and maintained for the supply chain & demand planning community. Thank you! 🙏
