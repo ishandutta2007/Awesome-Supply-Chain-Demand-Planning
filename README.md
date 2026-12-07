@@ -68,7 +68,7 @@ The **Supply Chain Planning (SCP) software market** is estimated at **$8–10 
 
 ## 💻 Open-Source GitHub Projects
 
-| Project | Stars | Description |
+| Project | GitHub_Stars | Description |
 |---------|-------|-------------|
 | **[Apache Superset](https://github.com/apache/superset)** [![GitHub Repo stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers) | 62,000+ | Enterprise open-source BI platform used to visualize forecast accuracy (MAPE/WMAPE/Bias), inventory days of supply, and S&OP executive review dashboards. |
 | **[Odoo (MRP, Inventory & Replenishment Suite)](https://github.com/odoo/odoo)** [![GitHub Repo stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) | 42,000+ | Modular open-source ERP featuring Master Production Schedules (MPS), automated reordering rules, make-to-order/stock workflows, and multi-warehouse replenishment. |
@@ -97,7 +97,7 @@ The **Supply Chain Planning (SCP) software market** is estimated at **$8–10 
 | **[Nixtla HierarchicalForecast](https://github.com/Nixtla/hierarchicalforecast)** [![GitHub Repo stars](https://img.shields.io/github/stars/Nixtla/hierarchicalforecast?style=social&color=white)](https://github.com/Nixtla/hierarchicalforecast/stargazers) | 773 | Open-source probabilistic hierarchical forecasting and reconciliation library (BottomUp, TopDown, MinTrace) essential for aligning SKU, store, regional, and national S&OP totals. |
 | **[Stockpyl](https://github.com/stockpyl/stockpyl)** [![GitHub Repo stars](https://img.shields.io/github/stars/stockpyl/stockpyl?style=social&color=white)](https://github.com/stockpyl/stockpyl/stargazers) | 450+ | Dedicated open-source Python library for supply chain inventory optimization implementing newsvendor, (s, S), base-stock, EOQ, and multi-echelon inventory (MEIO) models. |
 
-> **Sorting**: By GitHub stars (descending). Star badges link directly to each repo's stargazers page. Counts are approximate as of December 2026.
+> **Sorting**: By GitHub_Stars (descending). Stars_Badges link directly to each repo's stargazers page. Counts are approximate as of December 2026.
 
 
 ### 🔧 Additional Strong Open-Source Options
@@ -118,14 +118,14 @@ The **Supply Chain Planning (SCP) software market** is estimated at **$8–10 
 2. Add your entry in the appropriate section (SaaS or Open-Source)
 3. Follow the existing format: **Name (link)** — concise factual description
 4. For SaaS: include verified pricing, free-tier/trial limits, and company size
-5. For Open-Source: include GitHub link, star badge, and description
+5. For Open-Source: include GitHub link, Stars_Badge, and description
 6. Keep entries alphabetized within each section (or sorted by the designated column)
 7. Open a Pull Request
 
 
 ## ⚖️ Disclaimer
 
-This list is curated for informational purposes only. Pricing, trial terms, and company figures are **estimates based on public sources** (vendor websites, analyst reports, SEC filings, procurement disclosures) as of **December 2026** and may have changed. Always verify with the vendor before making purchasing decisions. Inclusion does not imply endorsement. Star counts are snapshots and fluctuate daily.
+This list is curated for informational purposes only. Pricing, trial terms, and company figures are **estimates based on public sources** (vendor websites, analyst reports, SEC filings, procurement disclosures) as of **December 2026** and may have changed. Always verify with the vendor before making purchasing decisions. Inclusion does not imply endorsement. Stars_Counts are snapshots and fluctuate daily.
 
 
 ## ⭐ Star History
